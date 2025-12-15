@@ -1,0 +1,11 @@
+rules_version = '2';
+
+service firebase.storage {
+  match /b/{bucket}/o {
+    // This rule allows anyone to read and write to Firebase Storage.
+    // This is suitable for a demo where no actual authentication is implemented.
+    match /{allPaths=**} {
+      allow read, write: if true;
+    }
+  }
+}

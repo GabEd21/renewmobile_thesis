@@ -1,0 +1,11 @@
+rules_version = '2';
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // This rule allows anyone to read and write to the entire database.
+    // This is suitable for a demo where no actual authentication is implemented.
+    match /{document=**} {
+      allow read, write: if true;
+    }
+  }
+}

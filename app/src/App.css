@@ -1,0 +1,47 @@
+/* Basic centering for the auth form if not logged in */
+/* Dashboards will take full width or use their own container styling */
+#root {
+  /* max-width: 1280px; /* Bootstrap containers will manage width */
+  /* margin: 0 auto; /* Bootstrap containers will manage margin */
+  /* padding: 2rem; /* Bootstrap containers will manage padding */
+  /* text-align: center; /* Components will manage their own text alignment */
+}
+
+/*
+  Vite default logo styles removed as they are not part of the current feature.
+  If logos are re-introduced, their styles can be added back.
+*/
+
+/*
+  Custom styles can be added here if Bootstrap defaults are not sufficient.
+  For this demo, we aim to use Bootstrap classes as much as possible.
+*/
+
+body {
+  /* background-color: #f8f9fa; */ /* Removed to allow Bootstrap theme to control body background */
+  /* Ensure body takes full height for sticky footer or full-height layouts if needed */
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+#root {
+  flex-grow: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+/*
+  Main content padding to account for fixed/sticky header.
+  The value (e.g., 56px) should match your header's height.
+  Layout.jsx already applies this style inline, but it can be a class.
+*/
+.main-content-area {
+  padding-top: 56px; /* Example: if header is 56px tall */
+  flex-grow: 1; /* Allow main content to fill available space */
+}
+
+/* Styling for chat message bubbles, if not fully covered by Bootstrap */
+.mw-75 {
+  max-width: 75%;
+}
